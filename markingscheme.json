@@ -1,0 +1,150 @@
+{
+  "schema_name": "AI Lab Evaluation Schema",
+  "exam_title": "Employee Management System",
+  "programming_language": "Python",
+  "total_marks": 40,
+
+  "criteria": [
+    {
+      "name": "Class Design + Menu Driven",
+      "max_marks": 6,
+      "description": {
+        "objective": "Evaluate the overall object-oriented design and menu-driven implementation.",
+        "check_points": [
+          "Required classes are created.",
+          "Constructors are implemented.",
+          "Getter and Setter methods are implemented if required.",
+          "Display() or __str__()/toString() method is implemented.",
+          "Menu-driven program is available.",
+          "All menu options invoke the correct functionality.",
+          "Exit option works correctly."
+        ],
+        "partial_marking": {
+          "menu_only": 2,
+          "partial": "Award proportional marks according to completion.",
+          "complete": 6
+        }
+      }
+    },
+
+    {
+      "name": "Add Employee + Validation",
+      "max_marks": 6,
+      "description": {
+        "objective": "Evaluate employee creation functionality.",
+        "check_points": [
+          "Employee object is created.",
+          "Employee is stored correctly.",
+          "Duplicate employee ID validation.",
+          "Salary validation.",
+          "Department validation.",
+          "Meaningful success/error messages."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Add Bonus + Validation",
+      "max_marks": 6,
+      "description": {
+        "objective": "Evaluate bonus calculation functionality.",
+        "check_points": [
+          "Bonus is added correctly.",
+          "Employee existence is verified.",
+          "Bonus amount validation.",
+          "Negative values are rejected.",
+          "Updated salary is displayed."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Deduct Salary + Validation",
+      "max_marks": 6,
+      "description": {
+        "objective": "Evaluate salary deduction functionality.",
+        "check_points": [
+          "Salary deduction works correctly.",
+          "Employee existence validation.",
+          "Negative deduction validation.",
+          "Salary cannot become negative.",
+          "Updated salary displayed."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Print All Employees",
+      "max_marks": 3,
+      "description": {
+        "objective": "Display all employee details.",
+        "check_points": [
+          "Displays complete employee information.",
+          "Uses display()/toString()/__str__().",
+          "Formatted output."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Display by Department",
+      "max_marks": 3,
+      "description": {
+        "objective": "Display employees department-wise.",
+        "check_points": [
+          "Filters employees correctly.",
+          "Department validation.",
+          "Handles empty department.",
+          "Displays matching employees."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Transaction History",
+      "max_marks": 5,
+      "description": {
+        "objective": "Maintain transaction history.",
+        "check_points": [
+          "Stores every transaction.",
+          "Displays transaction history.",
+          "Correct employee mapping.",
+          "Chronological ordering."
+        ],
+        "partial_marking": true
+      }
+    },
+
+    {
+      "name": "Top K Employees",
+      "max_marks": 5,
+      "description": {
+        "objective": "Display top K highest-paid employees.",
+        "check_points": [
+          "Sort employees correctly.",
+          "Accept K as input.",
+          "Validate K value.",
+          "Display only top K employees.",
+          "Handle insufficient records."
+        ],
+        "partial_marking": true
+      }
+    }
+  ],
+
+  "evaluation_rules": [
+    "Compare student implementation with faculty solution.",
+    "Accept different coding styles if functionality is correct.",
+    "Ignore variable names.",
+    "Ignore formatting differences.",
+    "Award partial marks according to implementation completeness.",
+    "Check validations for every functionality.",
+    "Evaluate each functionality independently.",
+    "Generate matched features, missing features and remarks."
+  ]
+}
